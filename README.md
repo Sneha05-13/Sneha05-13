@@ -1,9 +1,14 @@
 
-<h1 align="center">Hey, I'm Sneha 👋</h1>
+<h1 align="center">Hey, I'm Sneha Kushwaha 👋</h1>
 
 <h3 align="center">
-  Developer by curiosity, builder by passion.
+  Aspiring Software Developer | Web & Mobile App Development
 </h3>
+
+<p align="center">
+  Developer by curiosity, builder by passion.
+</p>
+
 
 <p align="center">
   I love exploring technologies, experimenting with ideas
