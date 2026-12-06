@@ -71,12 +71,23 @@ and the little discoveries I make while building things.
 📖 [Read my articles on Medium](https://medium.com/@learnwithme24)
 
 
-### 🌐 Find Me Around The Web
 
-- 💻 [GitHub](https://github.com/Sneha05-13)
-- 💼 [LinkedIn](https://www.linkedin.com/in/sneha-k-0a5rng354/)
-- 📸 [Instagram](https://www.instagram.com/snehaa_kushwaha._/)
-- ✍️ [Medium](https://medium.com/@learnwithme24)
+<h3 align="left">🌐 Find Me Around The Web</h3>
+
+<p align="left">
+  <a href="https://github.com/Sneha05-13">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sneha-k-0a5rng354/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/snehaa_kushwaha._/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://medium.com/@learnwithme24">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
+</p>
 
 
 ---
